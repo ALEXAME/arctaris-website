@@ -42,7 +42,6 @@ function setEmailLinks() {
     const subject = app ? `?subject=${encodeURIComponent(`Support request: ${app}`)}` : '';
     link.href = `mailto:${settings.email}${subject}`;
     link.textContent = settings.email;
-    link.hidden = false;
   }
 }
 
