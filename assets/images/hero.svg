@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 610" fill="none">
+<defs>
+  <linearGradient id="edge" x1="110" y1="520" x2="500" y2="45" gradientUnits="userSpaceOnUse"><stop stop-color="#244aae"/><stop offset=".63" stop-color="#4f8dff"/><stop offset="1" stop-color="#a5ebff"/></linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="560" y2="610" gradientUnits="userSpaceOnUse"><stop stop-color="#405ce0" stop-opacity=".48"/><stop offset="1" stop-color="#081528" stop-opacity=".58"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#2859db" stop-opacity=".24"/><stop offset="1" stop-color="#2859db" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#83a7e3" opacity=".22"/></pattern>
+</defs>
+<ellipse cx="324" cy="319" rx="318" ry="289" fill="url(#glow)"/>
+<rect x="32" y="33" width="576" height="544" fill="url(#dots)"/>
+<path d="M33 66V33h33m508 0h33v33m0 478v33h-33m-508 0H33v-33" stroke="#45638f"/>
+<path d="M322 57v496M56 307h530" stroke="#33527d" stroke-dasharray="3 8"/>
+<circle cx="322" cy="307" r="229" stroke="#25436d" stroke-dasharray="2 7"/>
+<circle cx="322" cy="307" r="190" stroke="#263f65"/>
+<ellipse cx="322" cy="452" rx="221" ry="48" stroke="#335388" transform="rotate(-12 322 452)"/>
+<ellipse cx="322" cy="454" rx="174" ry="29" stroke="#29446e" transform="rotate(-12 322 454)"/>
+<path d="M103 413h72l36-36m228-182 49-49h62M473 410l41 42h63M94 215h57l37 38" stroke="#446ba8"/>
+
+<polygon points="349,191 520,454 434,448 347,318 267,506 179,534" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.736" stroke-width="1"/>
+<polygon points="347,185 518,448 432,442 345,312 265,500 177,528" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.704" stroke-width="1"/>
+<polygon points="345,179 516,442 430,436 343,306 263,494 175,522" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.6719999999999999" stroke-width="1"/>
+<polygon points="343,173 514,436 428,430 341,300 261,488 173,516" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.64" stroke-width="1"/>
+<polygon points="341,167 512,430 426,424 339,294 259,482 171,510" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.6080000000000001" stroke-width="1"/>
+<polygon points="339,161 510,424 424,418 337,288 257,476 169,504" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.5760000000000001" stroke-width="1"/>
+<polygon points="337,155 508,418 422,412 335,282 255,470 167,498" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.544" stroke-width="1"/>
+<polygon points="335,149 506,412 420,406 333,276 253,464 165,492" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.512" stroke-width="1"/>
+<polygon points="333,143 504,406 418,400 331,270 251,458 163,486" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.48" stroke-width="1"/>
+<polygon points="331,137 502,400 416,394 329,264 249,452 161,480" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.448" stroke-width="1"/>
+<polygon points="329,131 500,394 414,388 327,258 247,446 159,474" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.41600000000000004" stroke-width="1"/>
+<polygon points="327,125 498,388 412,382 325,252 245,440 157,468" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.384" stroke-width="1"/>
+<polygon points="325,119 496,382 410,376 323,246 243,434 155,462" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.352" stroke-width="1"/>
+<polygon points="323,113 494,376 408,370 321,240 241,428 153,456" fill="url(#plate)" stroke="url(#edge)" stroke-opacity="0.94" stroke-width="1.6"/>
+<path d="M323 113 494 376M321 240l-80 188-88 27" stroke="#a1dcff" stroke-width="2"/>
+<path d="m323 335 44 73-92 12z" fill="#193875" stroke="#689cfa"/>
+<path d="m323 335 44 73-92 12z" fill="#64b9ff" fill-opacity=".32"/>
+<path d="m322 348 30 51-61 9z" stroke="#70c8ff" stroke-opacity=".7"/>
+
+<circle cx="103" cy="413" r="4" fill="#93ddff"/><circle cx="103" cy="413" r="9" stroke="#5d9bff" opacity=".38"/>
+<circle cx="550" cy="146" r="4" fill="#93ddff"/><circle cx="550" cy="146" r="9" stroke="#5d9bff" opacity=".38"/>
+<circle cx="577" cy="452" r="4" fill="#93ddff"/><circle cx="577" cy="452" r="9" stroke="#5d9bff" opacity=".38"/>
+<circle cx="94" cy="215" r="4" fill="#93ddff"/><circle cx="94" cy="215" r="9" stroke="#5d9bff" opacity=".38"/>
+<circle cx="322" cy="78" r="4" fill="#93ddff"/><circle cx="322" cy="78" r="9" stroke="#5d9bff" opacity=".38"/>
+<circle cx="322" cy="536" r="4" fill="#93ddff"/><circle cx="322" cy="536" r="9" stroke="#5d9bff" opacity=".38"/>
+<circle cx="522" cy="230" r="4" fill="#93ddff"/><circle cx="522" cy="230" r="9" stroke="#5d9bff" opacity=".38"/>
+<circle cx="127" cy="336" r="4" fill="#93ddff"/><circle cx="127" cy="336" r="9" stroke="#5d9bff" opacity=".38"/>
+</svg>
