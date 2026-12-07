@@ -1,48 +1,185 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080e1a">
-  <title>Grammatiko Privacy Policy | Arctaris Labs</title>
-  <meta name="description" content="Open the published privacy policy for Grammatiko.">
-  <link rel="canonical" href="https://arctarislabs.com/privacy/grammatiko/">
   <meta name="robots" content="noindex">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Arctaris Labs">
-  <meta property="og:title" content="Grammatiko Privacy Policy | Arctaris Labs">
-  <meta property="og:description" content="Open the published privacy policy for Grammatiko.">
-  <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/css/styles.css">
-  <script src="../../assets/js/config.js" defer></script>
-  <script src="../../assets/js/main.js" defer></script>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap bar">
-      <a class="brand" href="../../index.html" aria-label="Arctaris Labs home"><img src="../../assets/icons/wordmark.svg" width="234" height="48" alt=""></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
-      <nav id="primary-navigation" aria-label="Primary"><ul class="nav-list"><li><a href="../../index.html">Home</a></li><li><a href="../../apps/index.html">Applications</a></li><li><a href="../../about/index.html">About</a></li><li><a href="../../support/index.html">Support</a></li><li><a href="../../contact/index.html">Contact</a></li></ul></nav>
-    </div>
-  </header>
-  <main id="main" tabindex="-1">
-    <div class="page-head"><div class="wrap">
-      <h1>Grammatiko</h1>
-    </div></div>
-    <div class="wrap page-body"><div class="prose">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Datenschutz – Grammatiko</title>
+  <meta name="description" content="Datenschutzerklärung für Grammatiko">
 
-      <p><a class="button primary" href="https://alexame.github.io/grammatiko/">Read the privacy policy</a></p>
-      <p><a class="text-link" href="../index.html">All application privacy policies</a></p>
-    </div></div>
-  </main>
-  <footer class="site-footer">
-    <div class="wrap footer-layout">
-      <p>© Arctaris Labs</p>
-      <nav aria-label="Footer">
-        <ul class="footer-links"><li><a href="../index.html">Privacy Policies</a></li><li><a href="../../legal/index.html">Legal Notice / Impressum</a></li></ul>
-      </nav>
-    </div>
-  </footer>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1411;
+      --panel: #14211c;
+      --panel-2: #1c3027;
+      --text: #f4fbf7;
+      --muted: #b5c9be;
+      --accent: #bfe8d2;
+      --border: rgba(191, 232, 210, 0.14);
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      --max: 860px;
+      --radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(
+          circle at top,
+          rgba(191, 232, 210, 0.09),
+          transparent 30%
+        ),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 56px;
+    }
+
+    .hero {
+      background: linear-gradient(
+        180deg,
+        rgba(20, 33, 28, 0.98),
+        rgba(28, 48, 39, 0.98)
+      );
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .updated {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card {
+      background: rgba(20, 33, 28, 0.94);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(var(--max), calc(100% - 20px));
+        padding-top: 16px;
+      }
+
+      .hero,
+      .card {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <p class="eyebrow">Grammatiko</p>
+      <h1>Datenschutz</h1>
+      <p class="subtitle">Wie Daten und Käufe behandelt werden</p>
+      <p class="updated">Zuletzt aktualisiert: 11. September 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>Datenerhebung</h2>
+      <p>
+        Die App erhebt, speichert oder übermittelt keine direkt
+        identifizierenden personenbezogenen Daten wie deinen Namen,
+        deine E-Mail-Adresse oder deinen genauen Standort.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Diagnose- und Analysedaten</h2>
+      <p>
+        Die App verwendet keine Analyse-, Tracking- oder
+        Crash-Reporting-Dienste von Drittanbietern.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Käufe</h2>
+      <p>
+        Premium-Käufe werden sicher über Apple StoreKit und den App Store
+        abgewickelt. Die App verarbeitet oder speichert Zahlungsinformationen
+        nicht direkt.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Drittanbieter-Dienste</h2>
+      <p>
+        Für die Abwicklung von In-App-Käufen wird ausschließlich Apple
+        StoreKit verwendet. Apple kann kaufbezogene Daten gemäß den eigenen
+        Datenschutzbestimmungen verarbeiten.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Datenweitergabe</h2>
+      <p>
+        Der Entwickler verkauft, vermietet oder teilt keine personenbezogenen
+        Daten. Kaufbezogene Informationen werden ausschließlich durch Apple
+        verarbeitet, soweit dies für die Kaufabwicklung erforderlich ist.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Kontakt</h2>
+      <p>
+        Wenn du Fragen zum Datenschutz hast, kontaktiere bitte:
+        support@arctarislabs.com
+      </p>
+    </section>
+  </div>
 </body>
 </html>
