@@ -1,3 +1,3 @@
 window.arctarisSettings = {
-  email: 'info@alexmehanic.com'
+  email: 'support@arctarislabs.com'
 };

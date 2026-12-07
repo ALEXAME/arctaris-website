@@ -14,11 +14,10 @@ To preview the custom error page locally, open `404.html`. GitHub Pages serves i
 
 ## Before public launch
 
-- General inquiries and app support use `info@alexmehanic.com`, configured in [assets/js/config.js](assets/js/config.js). Test inbound delivery before launch. Update the static email link in the Impressum if the address changes.
+- General inquiries and app support use `support@arctarislabs.com`, configured in [assets/js/config.js](assets/js/config.js). Test inbound delivery before launch. Update the static email links on Contact, Support and the Impressum if the address changes.
 - The [Impressum](legal/index.html) includes the proprietor, business address, contact details and VAT ID. Confirm any applicable registered business name, registered seat, Firmenbuch number and court, trade authorization and location, GISA number, authority, professional or chamber details, applicable rules and Mediengesetz disclosure. Confirm which requirements apply using [WKO guidance by legal form](https://www.wko.at/internetrecht/impressumsvorschriften-fuer-websites-und-e-mails-nach-rec).
 - Review whether a separate website privacy notice is needed. Assess GitHub Pages hosting logs, incoming emails, their purposes and retention. This repository loads no analytics, tracking scripts or cookies of its own.
 - Verify each application’s description, release status, supported platforms, store URLs and official artwork. The supplied roadmap identifies Organic Chemistry Naming as the flagship, its Android version as in development, and Network Lab as in development. Other platform and release details are pending. Store links and official app artwork are omitted until supplied.
-- Verify the disclosures for all six application policy drafts before submitting any of their URLs to a store. Confirm the controller, data collection, local storage, sync, third parties, purchases, analytics, retention, user rights and contact details separately for each app and platform.
 
 ## GitHub Pages and custom domain
 
@@ -53,11 +52,11 @@ Use `Alexander Mehanic` as the legal organization name in Dun & Bradstreet, Goog
 
 ### Add or update an application
 
-Copy an `article.app-card` in [apps/index.html](apps/index.html) and assign a unique, stable slug to its ID. Update its name, description, category, platforms and status. Add only verified listings to its `.card-links` block. Keep its privacy URL and support URL tied to the slug. In [support/index.html](support/index.html), add an option with that `data-slug`. Add the new policy page and link it in [the policy overview](privacy/index.html).
+Copy an `article.app-card` in [apps/index.html](apps/index.html) and assign a unique, stable slug to its ID. Update its name, description, category, platforms and status. Add only verified listings to its `.card-links` block. Link to its published privacy policy when available and keep its support URL tied to the slug. In [support/index.html](support/index.html), add an option with that `data-slug`. Add its published policy URL to the [homepage](index.html) and the [policy overview](privacy/index.html).
 
-### Publish a verified privacy policy
+### Update a privacy policy link
 
-Edit the app’s `privacy/<slug>/index.html` and replace the draft prompts with verified disclosures and an effective date. Update its title, description and social metadata, revise the visible draft labels on the policy overview and app card, and then remove the page’s `noindex` directive and add its canonical URL to [sitemap.xml](sitemap.xml). Keep the overview’s explanation accurate while any drafts remain. Once the legal notice is complete and published, update its metadata, remove its `noindex`, and include its canonical URL in the sitemap. The drafts are publicly reachable when deployed and `noindex` controls indexing only.
+Update the URL on the homepage, in the privacy overview, on the app card if present, and on any existing app-specific privacy route. Keep external policy URLs out of the site sitemap. Once the legal notice is complete, remove its `noindex` directive and add its canonical URL to the sitemap.
 
 ### Replace icons and add screenshots
 
