@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for security2brain">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0a0d18;
+      --panel: #151a2c;
+      --panel-2: #1f2540;
+      --text: #f5f6fb;
+      --muted: #c4c8d8;
+      --accent: #ff8a96;
+      --border: rgba(255, 138, 150, 0.16);
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      --max: 860px;
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(208, 2, 27, 0.22), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .wrap {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 56px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 20px;
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      background: rgba(21, 26, 44, 0.92);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .lang-switcher label {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .lang-switcher select {
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 14px;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, rgba(27, 33, 56, 0.98), rgba(58, 10, 22, 0.98));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .updated {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card {
+      background: rgba(21, 26, 44, 0.94);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    p { margin: 0; }
+
+    a { color: var(--accent); }
+
+    .lang-block { display: none; }
+    .lang-block.active { display: block; }
+
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(var(--max), calc(100% - 20px));
+        padding-top: 16px;
+      }
+
+      .topbar { justify-content: stretch; }
+
+      .lang-switcher {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .hero, .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="lang-switcher">
+        <label for="lang">Language</label>
+        <select id="lang" aria-label="Select language">
+          <option value="de">Deutsch</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+    </div>
+
+    <main class="lang-block" data-lang="de">
+      <header class="hero">
+        <p class="eyebrow">security2brain</p>
+        <h1>Datenschutz</h1>
+        <p class="subtitle">Wie Daten, Abonnements und die Bestehensgarantie behandelt werden</p>
+        <p class="updated">Zuletzt aktualisiert: 10. Dezember 2026</p>
+      </header>
+
+      <section class="card">
+        <h2>Datenerhebung</h2>
+        <p>Die App erhebt keine personenbezogenen Daten, speichert sie nicht auf Servern und übermittelt sie nicht. Es gibt kein Konto und keine Anmeldung.</p>
+      </section>
+      <section class="card">
+        <h2>Lernfortschritt</h2>
+        <p>Deine Antworten, PBQ-Ergebnisse, Prüfungssimulationen und Karteikarten-Fortschritte werden ausschließlich auf deinem Gerät gespeichert. Sie werden nie an den Entwickler oder an Dritte gesendet. Wenn du die App löschst, werden diese Daten gelöscht.</p>
+      </section>
+      <section class="card">
+        <h2>Keine Analyse, keine Werbung</h2>
+        <p>Die App enthält keine Analyse-, Absturzberichts- oder Werbe-SDKs und verfolgt dich nicht über andere Apps oder Websites hinweg.</p>
+      </section>
+      <section class="card">
+        <h2>Käufe und Abonnements</h2>
+        <p>Premium gibt es als automatisch verlängerbare Abonnements (1 Monat und 3 Monate), sicher abgewickelt über Apple StoreKit und den App Store. Die Zahlung erfolgt über deinen Apple-Account; die App verarbeitet oder speichert keine Zahlungsinformationen. Um Premium freizuschalten, prüft die App über StoreKit lediglich den Abonnementstatus. Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ablauf des aktuellen Zeitraums gekündigt werden. Du kannst sie jederzeit in den Einstellungen deines Apple-Accounts verwalten und kündigen. Es gelten die <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard-Nutzungsbedingungen (EULA) von Apple</a>.</p>
+      </section>
+      <section class="card">
+        <h2>Bestehensgarantie</h2>
+        <p>Das 3-Monats-Abo enthält eine Bestehensgarantie: Wenn du die Prüfung CompTIA Security+ SY0-801 nicht bestehst, bekommst du weitere 90 Tage Premium kostenlos. Bedingungen: Du hast das 3-Monats-Abo; du hattest vor deinem Prüfungstermin mindestens 30 Tage Premium; du hast vor der Prüfung mindestens 3 vollständige Prüfungssimulationen in der App abgeschlossen; du hast die offizielle Prüfung abgelegt und nicht bestanden; du sendest deinen offiziellen Score-Report innerhalb von 30 Tagen nach der Prüfung; die Garantie gilt einmal pro Person. Die Verlängerung ist ein einmaliger App-Store-Angebotscode für 90 kostenlose Tage im 3-Monats-Abo, der in der App eingelöst wird. Ist dein Abo noch aktiv, beginnen die kostenlosen Tage mit der nächsten Verlängerung; danach verlängert es sich zum regulären Preis, sofern du nicht kündigst. Es gibt keine Geldrückerstattung; deine gesetzlichen Rechte und Apples Erstattungsrichtlinien bleiben unberührt.</p>
+      </section>
+      <section class="card">
+        <h2>Garantieanfragen</h2>
+        <p>Wenn du die Bestehensgarantie beantragst, sendest du eine E-Mail an den Support. Sie enthält deine E-Mail-Adresse, die von der App vorbereiteten Angaben (Abo, ursprüngliche App-Store-Transaktions-ID, Premium-Startdatum, Anzahl und Ergebnisse der Prüfungssimulationen, App-Version) und deinen Score-Report. Diese Angaben werden nur zur Prüfung der Anfrage und zum Versand des Angebotscodes verwendet und innerhalb von 90 Tagen nach Abschluss der Anfrage gelöscht.</p>
+      </section>
+      <section class="card">
+        <h2>Drittanbieter-Dienste</h2>
+        <p>Der einzige Drittanbieter ist Apple (StoreKit und App Store) für Käufe. Apple kann Daten gemäß den eigenen Datenschutzbestimmungen verarbeiten.</p>
+      </section>
+      <section class="card">
+        <h2>Datenweitergabe</h2>
+        <p>Der Entwickler verkauft, vermietet oder teilt keine personenbezogenen Daten.</p>
+      </section>
+      <section class="card">
+        <h2>Kontakt</h2>
+        <p>Wenn du Fragen zum Datenschutz hast, kontaktiere bitte: support@arctarislabs.com</p>
+      </section>
+    </main>
+
+    <main class="lang-block" data-lang="en">
+      <header class="hero">
+        <p class="eyebrow">security2brain</p>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">How data, subscriptions and the pass guarantee are handled</p>
+        <p class="updated">Last updated: December 10, 2026</p>
+      </header>
+
+      <section class="card">
+        <h2>Data Collection</h2>
+        <p>The app does not collect, store on any server or transmit personal information. There is no account and no login.</p>
+      </section>
+      <section class="card">
+        <h2>Learning Progress</h2>
+        <p>Your answers, PBQ results, exam simulations and flashcard progress are stored only on your device. They are never sent to the developer or to third parties. Deleting the app deletes this data.</p>
+      </section>
+      <section class="card">
+        <h2>No Analytics, No Advertising</h2>
+        <p>The app contains no analytics, crash reporting or advertising SDKs and does not track you across other apps or websites.</p>
+      </section>
+      <section class="card">
+        <h2>Purchases and Subscriptions</h2>
+        <p>Premium is available as auto-renewable subscriptions (1 month and 3 months), handled securely through Apple StoreKit and the App Store. Payment is charged to your Apple Account; the app does not process or store payment information. To unlock Premium, the app only checks your subscription status via StoreKit. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel them at any time in your Apple Account settings. Apple’s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard End User License Agreement (EULA)</a> applies.</p>
+      </section>
+      <section class="card">
+        <h2>Pass Guarantee</h2>
+        <p>The 3-month plan includes a pass guarantee: if you do not pass the CompTIA Security+ SY0-801 exam, you can get another 90 days of Premium for free. Conditions: you subscribe to the 3-month plan; you had Premium for at least 30 days before your exam date; you completed at least 3 full exam simulations in the app before the exam; you took the official exam and did not pass; you send your official score report within 30 days of the exam; the guarantee applies once per person. The extension is a one-time App Store offer code for 90 free days on the 3-month plan, redeemed in the app. If your subscription is still active, the free days start at your next renewal; afterwards it renews at the regular price unless you cancel. There is no cash refund; your statutory rights and Apple’s refund policy are not affected.</p>
+      </section>
+      <section class="card">
+        <h2>Guarantee Requests</h2>
+        <p>If you request the pass guarantee, you send an e-mail to support. It contains your e-mail address, the details the app prepares (plan, original App Store transaction id, Premium start date, number and scores of exam simulations, app version) and your score report. This information is used only to check the request and send the offer code, and it is deleted within 90 days after the request is closed.</p>
+      </section>
+      <section class="card">
+        <h2>Third-Party Services</h2>
+        <p>The only third-party service is Apple (StoreKit and the App Store) for purchases. Apple may process data according to its own privacy policy.</p>
+      </section>
+      <section class="card">
+        <h2>Data Sharing</h2>
+        <p>The developer does not sell, rent, or share personal information.</p>
+      </section>
+      <section class="card">
+        <h2>Contact</h2>
+        <p>If you have questions regarding privacy, please contact: support@arctarislabs.com</p>
+      </section>
+    </main>
+
+  </div>
+
+  <script>
+    const select = document.getElementById('lang');
+    const blocks = document.querySelectorAll('.lang-block');
+
+    function setLanguage(lang) {
+      blocks.forEach(block => {
+        block.classList.toggle('active', block.dataset.lang === lang);
+      });
+
+      document.documentElement.lang = lang;
+      select.value = lang;
+      localStorage.setItem('privacy_lang', lang);
+
+      const active = document.querySelector(`.lang-block[data-lang="${lang}"] h1`);
+      if (active) document.title = active.textContent;
+    }
+
+    const supportedLanguages = ['de', 'en'];
+    const saved = localStorage.getItem('privacy_lang');
+    const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    const initial = supportedLanguages.includes(saved)
+      ? saved
+      : (supportedLanguages.includes(browserLang) ? browserLang : 'en');
+
+    select.addEventListener('change', event => setLanguage(event.target.value));
+    setLanguage(initial);
+  </script>
+</body>
+</html>
