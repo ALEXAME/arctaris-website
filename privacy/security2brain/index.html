@@ -4,7 +4,7 @@
   <meta name="robots" content="noindex">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Privacy Policy</title>
+  <title>Privacy Policy – security2brain – Arctaris Labs</title>
   <meta name="description" content="Privacy Policy for security2brain">
   <style>
     :root {
@@ -162,8 +162,12 @@
         <p class="eyebrow">security2brain</p>
         <h1>Datenschutz</h1>
         <p class="subtitle">Wie Daten, Abonnements und die Bestehensgarantie behandelt werden</p>
-        <p class="updated">Zuletzt aktualisiert: 10. Dezember 2026</p>
+        <p class="updated">Zuletzt aktualisiert: 19. Dezember 2026</p>
       </header>
+      <section class="card">
+        <h2>Anbieter und Verantwortlicher</h2>
+        <p>Diese Datenschutzerklärung gilt für die App security2brain für iPhone und iPad (App Store). Herausgeber der App ist Arctaris Labs, der im Store-Eintrag angezeigte Entwicklername. Arctaris Labs ist eine Marke von Alexander Mehanic, Einzelunternehmer, Telekygasse 3/2/5, 1190 Wien, Österreich, dem für die Datenverarbeitung Verantwortlichen. E-Mail: <a href="mailto:support@arctarislabs.com">support@arctarislabs.com</a>. Siehe auch das <a href="/legal/">Impressum</a>.</p>
+      </section>
 
       <section class="card">
         <h2>Datenerhebung</h2>
@@ -208,8 +212,12 @@
         <p class="eyebrow">security2brain</p>
         <h1>Privacy Policy</h1>
         <p class="subtitle">How data, subscriptions and the pass guarantee are handled</p>
-        <p class="updated">Last updated: December 10, 2026</p>
+        <p class="updated">Last updated: December 19, 2026</p>
       </header>
+      <section class="card">
+        <h2>Developer and Responsible Party</h2>
+        <p>This privacy policy applies to the app security2brain for iPhone and iPad (App Store). The app is published by Arctaris Labs, the developer name shown in the store listing. Arctaris Labs is a brand operated by Alexander Mehanic, sole proprietor, Telekygasse 3/2/5, 1190 Vienna, Austria, who is the controller responsible for the processing of data. Email: <a href="mailto:support@arctarislabs.com">support@arctarislabs.com</a>. See also the <a href="/legal/">legal notice</a>.</p>
+      </section>
 
       <section class="card">
         <h2>Data Collection</h2>
@@ -265,7 +273,7 @@
       localStorage.setItem('privacy_lang', lang);
 
       const active = document.querySelector(`.lang-block[data-lang="${lang}"] h1`);
-      if (active) document.title = active.textContent;
+      if (active) document.title = `${active.textContent} – security2brain`;
     }
 
     const supportedLanguages = ['de', 'en'];
