@@ -85,6 +85,7 @@ p { color: var(--muted); }
 .prose section + section { margin-top: 2rem; }
 .prose h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); margin-bottom: .65rem; }
 .prose p + p, .prose .notice + section { margin-top: 1rem; }
+.prose h3 { margin-top: 1.75rem; margin-bottom: .5rem; }
 .notice { border-left: 3px solid var(--accent); border-radius: .25rem; padding: .9rem 1rem; background: var(--panel); color: var(--text); }
 .policy-index { padding: 0; margin: 1rem 0 0; list-style: none; }
 .policy-index li { border-bottom: 1px solid var(--line); display: flex; gap: .5rem 1rem; justify-content: space-between; flex-wrap: wrap; align-items: center; padding-block: .25rem; }
