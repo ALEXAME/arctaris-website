@@ -1,0 +1,16 @@
+/* Light theme for the standalone app privacy pages, which bring their own dark styles. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f8fd;
+  --panel: #ffffff;
+  --panel-2: #ffffff;
+  --text: #0d1726;
+  --muted: #46566d;
+  --accent: #1a56c4;
+  --border: #d3deec;
+  --shadow: 0 8px 24px rgba(20, 45, 90, .06);
+}
+:root[data-theme="light"] body { background: var(--bg); }
+:root[data-theme="light"] .lang-switcher,
+:root[data-theme="light"] .card { background: var(--panel); }
+:root[data-theme="light"] .hero { background: linear-gradient(155deg, #dfeaff, #ffffff 75%); }
