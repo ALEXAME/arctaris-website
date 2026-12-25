@@ -130,10 +130,9 @@ p { color: var(--muted); }
 .app-card .card-links a, .feature .actions a { position: relative; z-index: 1; }
 .app-section { margin-top: clamp(2.25rem, 5vw, 3.5rem); }
 .app-section > h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); margin-bottom: 1.25rem; }
-.shots { display: flex; gap: 1rem; margin: 0; padding: .5rem .5rem 1rem; list-style: none; overflow-x: auto; scroll-snap-type: x proximity; }
-.shots li { flex: 0 0 min(15rem, 68vw); scroll-snap-align: start; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(9.5rem, 29%), 1fr)); gap: clamp(.6rem, 1.5vw, 1rem); margin: 0; padding: 0; list-style: none; }
 .shots a { display: block; }
-.shots img { width: 100%; border: 1px solid var(--line); border-radius: 1rem; }
+.shots img { width: 100%; aspect-ratio: 6 / 13; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: .75rem; }
 .app-intro, .app-notes { display: grid; gap: .75rem; max-width: 53rem; }
 .app-intro p:first-child { color: var(--text); font-size: 1.15rem; font-weight: 650; }
 .app-details { columns: 2; column-gap: clamp(1.5rem, 4vw, 3rem); margin-top: 2rem; }
