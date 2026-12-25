@@ -118,6 +118,32 @@ p { color: var(--muted); }
 .app-card h2 { font-size: clamp(1.35rem, 2.3vw, 1.85rem); letter-spacing: -.035em; }
 .app-card.flagship { border-color: var(--flagship-line); background: linear-gradient(155deg, var(--flagship), var(--panel) 72%); }
 .app-icon { width: 3rem; height: 3rem; border-radius: .65rem; object-fit: contain; }
+.app-icon-large { width: 5rem; height: 5rem; border-radius: 1.1rem; margin-block: .5rem 1.25rem; }
+/* The title link covers the whole card; the other links stay on top of it. */
+.app-card, .feature { position: relative; }
+.card-link { color: inherit; text-decoration: none; }
+.card-link::after { content: ''; position: absolute; inset: 0; border-radius: .65rem; }
+.card-link:focus-visible { outline: none; }
+.card-link:focus-visible::after { outline: 3px solid var(--cyan); outline-offset: 4px; }
+.app-card:hover, .feature:hover { border-color: var(--accent); }
+.app-card:hover .card-link, .feature:hover .card-link { color: var(--accent); }
+.app-card .card-links a, .feature .actions a { position: relative; z-index: 1; }
+.app-section { margin-top: clamp(2.25rem, 5vw, 3.5rem); }
+.app-section > h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); margin-bottom: 1.25rem; }
+.shots { display: flex; gap: 1rem; margin: 0; padding: .5rem .5rem 1rem; list-style: none; overflow-x: auto; scroll-snap-type: x proximity; }
+.shots li { flex: 0 0 min(15rem, 68vw); scroll-snap-align: start; }
+.shots a { display: block; }
+.shots img { width: 100%; border: 1px solid var(--line); border-radius: 1rem; }
+.app-intro, .app-notes { display: grid; gap: .75rem; max-width: 53rem; }
+.app-intro p:first-child { color: var(--text); font-size: 1.15rem; font-weight: 650; }
+.app-details { columns: 2; column-gap: clamp(1.5rem, 4vw, 3rem); margin-top: 2rem; }
+.app-details section { break-inside: avoid; padding-bottom: 1.75rem; }
+.app-details h3 { margin-bottom: .6rem; }
+.app-details p + p, .app-details ul + p { margin-top: .6rem; }
+.app-details ul { margin: 0; padding-left: 1.2rem; color: var(--muted); }
+.app-details p + ul { margin-top: .4rem; }
+.app-details li + li { margin-top: .3rem; }
+.app-notes { font-size: .9rem; }
 .meta { margin: 0; display: grid; gap: .4rem; font-size: .9rem; }
 .meta div { display: grid; gap: .1rem; }
 .meta dt { font-weight: 650; }
@@ -157,6 +183,7 @@ select { appearance: none; font: inherit; min-height: 2.8rem; width: min(100%, 2
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nav-list { gap: .2rem 1rem; }
   .hero-layout { min-height: auto; }
+  .app-details { columns: 1; }
 }
 
 @media (max-width: 43rem) {
